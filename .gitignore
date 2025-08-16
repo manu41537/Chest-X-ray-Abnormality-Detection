@@ -1,0 +1,32 @@
+# Model files
+models/*.h5
+models/*.keras
+models/app_ready_model.keras
+models/fine_tuned_model.keras
+
+# Dataset files
+data/nih_sample/images/
+data/organized/
+
+# TensorFlow logs
+models/logs/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Environment
+.env
+.venv
+env/
+venv/
+ENV/
